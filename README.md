@@ -410,12 +410,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - FastAPI for the excellent web framework
 - The open-source community for various libraries and tools
 
-## 📧 Contact
 
-Saiteja - [@Saiteja1718](https://github.com/Saiteja1718)
-
-Project Link: [https://github.com/Saiteja1718/Resume_Fit-AI-Semantic-Matching-for-Jobs](https://github.com/Saiteja1718/Resume_Fit-AI-Semantic-Matching-for-Jobs)
-
----
-
-**Made with ❤️ by Saiteja**
